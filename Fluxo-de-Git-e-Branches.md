@@ -1,11 +1,11 @@
-## Git Flow: 
+## Git Flow 
 
 - `main`: versão estável
 - `develop`: desenvolvimento contínuo
 - `feature/nome-da-feature`: novas funcionalidades
 - `hotfix/nome`: correções urgentes
 
-## Padrão de commits:
+## Padrão de commits
 
 ```bash
 feat: adicionar nova funcionalidade
