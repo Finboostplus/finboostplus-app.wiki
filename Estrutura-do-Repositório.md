@@ -1,4 +1,4 @@
-## Estrutura do Repositório
+##  FinBoost+
 
 ```
 finboostplus-app/
