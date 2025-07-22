@@ -1,0 +1,6 @@
+- Modularização por componentes e serviços
+- Divisão clara de responsabilidades: `Controller`, `Service`, `Model`, `Repository`
+- Documentação automática com Swagger (backend)
+- Uso de `JSDoc` e `Javadoc` para código reutilizável
+- Comentários apenas quando necessário (sem excesso)
+- Testes com JUnit/Mockito e React Testing Library
