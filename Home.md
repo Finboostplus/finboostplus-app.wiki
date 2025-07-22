@@ -1,4 +1,4 @@
-# Wiki: Controle Financeiro Compartilhado
+# FinBoost+
 
 ## Índice
 
