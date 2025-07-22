@@ -1,5 +1,3 @@
-# FinBoost+
-
 ## Índice
 
 - [Visão Geral](Visao-Geral.md)
