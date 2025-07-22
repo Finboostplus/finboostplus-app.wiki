@@ -1,6 +1,6 @@
-# 📘 Wiki: Controle Financeiro Compartilhado
+# Wiki: Controle Financeiro Compartilhado
 
-## 📂 Índice
+## Índice
 
 - [Visão Geral](Visao-Geral.md)
 - [Como Rodar o Projeto](Como-Rodar-o-Projeto.md)
