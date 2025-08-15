@@ -20,3 +20,4 @@
 ### **Documentação Técnica**
 - [API - Guia Rápido](./API-Guia-Rapido)  
 - [Documentação Completa](https://finboostplus.github.io/finboostplus-app/)  
+  
