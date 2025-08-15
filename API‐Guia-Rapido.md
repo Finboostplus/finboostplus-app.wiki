@@ -65,4 +65,4 @@ curl -X POST https://api.finboostplus.com/auth/login \
 ---
 
 **Relacionado:**  
-[API - Documentação](./API-Documentacao)
+[API - Documentação](./API‐Documentacao)
