@@ -1,5 +1,5 @@
 ### **Visão Geral**
-- [Sobre o Projeto](./Visao-Geral)  
+- [Sobre o Projeto](./Sobre-o-Projeto)  
 - [Roadmap](./Roadmap)  
 
 ### **Desenvolvimento**
