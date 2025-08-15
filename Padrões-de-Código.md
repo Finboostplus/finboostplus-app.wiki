@@ -1,4 +1,0 @@
-- **camelCase**: para variáveis e funções
-- **PascalCase**: para nomes de classes e componentes
-- **snake_case**: para nomes de tabelas e colunas no banco de dados
-- Comentários em português, objetivos e claros
