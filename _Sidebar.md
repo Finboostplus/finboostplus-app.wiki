@@ -1,6 +1,6 @@
 ### **Visão Geral**
-- [Sobre o Projeto](./Sobre-o-Projeto)  
-- [Roadmap Interno](./Roadmap-Interno)  
+- [Sobre o Projeto](./Visao-Geral)  
+- [Roadmap](./Roadmap)  
 
 ### **Desenvolvimento**
 - [Como Rodar o Projeto](./Como-Rodar-o-Projeto)  
