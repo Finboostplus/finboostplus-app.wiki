@@ -53,4 +53,4 @@ Este roadmap apresenta as etapas de desenvolvimento do **FinBoost+**, desde o MV
 
 ---
 
-**Relacionado:** [Visão Geral](./Visao-Geral) | [Documentação Técnica Completa](https://finboostplus.github.io/finboostplus-app/)
+**Relacionado:** [Sobre o Projeto](./Sobre-o-Projeto) | [Documentação Técnica Completa](https://finboostplus.github.io/finboostplus-app/)
