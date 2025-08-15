@@ -48,4 +48,4 @@ https://api.finboostplus.com/scalar
 ---
 
 **Relacionado:**  
-[API - Guia Rápido](./API-Guia-Rapido)
+[API - Guia Rápido](./API‐Guia-Rapido)
