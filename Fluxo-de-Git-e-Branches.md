@@ -70,4 +70,4 @@ docs(readme): atualiza instruções de instalação
 ---
 
 **Relacionado:**  
-[Boas Práticas de Desenvolvimento](./Boas-Praticas-de-Desenvolvimento) | [Padrões de Código](./Padroes-de-Codigo) | [CONTRIBUTING.md](../CONTRIBUTING.md)
+[Boas Práticas de Desenvolvimento](./Boas-Praticas-de-Desenvolvimento) | [Padrões de Código](./Padroes-de-Codigo) | [CONTRIBUTING.md](https://github.com/Finboostplus/finboostplus-app/blob/develop/CONTRIBUTING.md)
