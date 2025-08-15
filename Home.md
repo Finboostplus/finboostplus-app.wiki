@@ -1,5 +1,3 @@
-# 🏠 FinBoost+ — Wiki
-
 Bem-vindo à **Wiki do FinBoost+**, o guia interno para o desenvolvimento e manutenção do nosso projeto.  
 Aqui você encontrará **padrões, orientações e links** essenciais para manter o trabalho do time organizado e alinhado.
 
