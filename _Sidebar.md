@@ -1,7 +1,3 @@
-## Estrutura da Wiki
-
-> Utilize o menu lateral para navegar entre os tópicos.
-
 ### **Visão Geral**
 - [Sobre o Projeto](./Sobre-o-Projeto)  
 - [Roadmap Interno](./Roadmap-Interno)  
