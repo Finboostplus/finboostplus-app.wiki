@@ -1,4 +1,3 @@
-### Sobre
 O **FinBoost+** é um sistema **fullstack** para gerenciamento de finanças pessoais e compartilhadas.  
 Permite **registro e divisão de despesas**, acompanhamento de saldos individuais, geração de relatórios e sugestões inteligentes com IA.
 
