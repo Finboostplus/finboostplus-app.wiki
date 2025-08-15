@@ -38,7 +38,7 @@ Criar uma aplicação web que seja:
 
 ---
 
-## Documentos Relacionados
+### Documentos Relacionados
 - [Roadmap Interno](./Roadmap-Interno)
 - [Personas e Cenários](../project_docs/personas.md)
 - [Documentação Técnica Completa](https://finboostplus.github.io/finboostplus-app/)
