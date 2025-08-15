@@ -18,7 +18,7 @@
 - [Configuração de Ambiente](./Configuracao-de-Ambiente)  
 
 ### **Documentação Técnica**
-- [API - Guia Rápido](./API-Guia-Rapido)
-- [API - Documentação](./API-Documentacao)  
-- [Documentação Completa](https://finboostplus.github.io/finboostplus-app/)  
+- [API - Guia Rápido](./API‐Guia-Rapido)
+- [API - Documentação](./API‐Documentacao)  
+- [Documentação Completa](https://finboostplus.github.io/finboostplus-app/)
   
